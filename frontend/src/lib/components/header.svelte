@@ -7,4 +7,4 @@
             <a href="#Kontakt">Kontakt</a>
         </nav>
     </div>
-</head>
+</header>
